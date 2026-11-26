@@ -1,0 +1,13 @@
+
+# CLI Interface
+typer
+rich
+
+# Environment Configuration
+python-dotenv
+
+# HTTP Client (future AI provider integration)
+httpx
+
+# Testing
+pytest
