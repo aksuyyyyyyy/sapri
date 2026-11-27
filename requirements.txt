@@ -3,11 +3,14 @@
 typer
 rich
 
-# Environment Configuration
+# Configuration
 python-dotenv
 
-# HTTP Client (future AI provider integration)
+# HTTP Client
 httpx
+
+# AI Provider
+openrouter
 
 # Testing
 pytest
